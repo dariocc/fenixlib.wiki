@@ -13,7 +13,7 @@ These types model the ground concepts that the library allows to work with. Sinc
 Sprites in FenixLib associate graphic data (i.e. a 2d image) with a description and a collection of coordinates called [Pivot Points](PivotPoints). This added information is relevant (useful) in the context of game programming.
 
 ## Sprite Assets
-Since games can require tons of sprites, it makes sense to arrange them in _collections of sprites_ which make them easier to deal with and sometimes provide benefits in terms of performance because several sprites are loaded at once. This is exactly what the Sprite Asset concept represents. A Sprite Asset in FenixLib, imposes some additinoal restrictions to the type of sprites it can contain. Besides, an Sprite Asset assigns a unique numeric id that can be used to retrieve a certain Sprite within the collection.
+Since games can require tons of sprites, it makes sense to arrange them in _collections of sprites_. This makes it both easier to work with them but also can provide performance benefits. Collections of sprites are represented in FenixLib by Sprite Assets. Sprite Assets are not mere containers, but impose some restrictions to the type of sprites it can contain. We will talk more about that later. A Sprite Asset assigns also a unique numeric identifier to each Sprite so as it can be later retrieved.
 
 ## Bitmap Fonts
 
