@@ -35,7 +35,7 @@ The different graphic formats in FenixLib are motivated by the different graphic
 ### Sprites
 Sprites in FenixLib associate graphic with a description an ordered collection of coordinates called [Pivot Points](PivotPoints). This added information is relevant (useful) in the context of game programming because they allow to 
 define _virtual points_. The pivot point number 0 is called the _center of the sprite_ as it is used during drawing
-operations to center the sprite on the screen. The ```ISprite``` interface models this concept.
+operations to center the sprite on the screen. ```ISprite``` interface represent this concept inside FenixLib.
 
 ### Sprite Assortments
 Since games can require tons of sprites, it makes sense to arrange them in _collections of sprites_. This makes it both easier to work with them but also can provide performance benefits. Collections of sprites are represented in FenixLib by the ```ISpriteAssortment``` type. Sprite assortments implementations are not mere containers, but impose some restrictions to the type of sprites it can contain. Sprite assortment assigns also a unique numeric identifier to each Sprite so as it can be later retrieved.
