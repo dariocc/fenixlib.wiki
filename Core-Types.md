@@ -19,15 +19,17 @@ The different graphic formats in FenixLib are motivated by the different graphic
 
 * Monochrome graphics.
   Monochrome graphics can only contain black or white pixels. Each byte in the ```PixelData``` array contains up
-  to 8 pixels, determined by the value of the each bit in the byte (a 0 is a _black_ and 1 _white_). 
-  Notice that the notion of _black_ is a bit special in FenixLib, as it could mean _transparent_.
-  More on that in [transparency].
+  to 8 pixels, determined by the value of the each bit in the byte (a 0 is a _black_ and 1 _white_). The fact
+  that several pixels are stored in the same byte makes the Monochrome graphic format a _packed format_.
+  The pixels are stored by _rows_ of n-tuples of bytes. The last byte of each row may contain up to 7 bits that are not 
+  used if the width of the graphic is not multiple of 8.
 
 * Indexed graphics.
-  TODO
+  In indexed graphics every pixel is stored in one byte. However, the byte value does not directly represent a color
+  but an _index_ in a _color table_ called _palette_. A palette can contain up to RGB 256 colors.
 
 * 16bpp graphics.
-  TODO
+  
 
 * 32bpp graphics.
   TODO
