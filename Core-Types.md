@@ -1,7 +1,7 @@
 The ```FenixLib.Core``` exposes the core types upon which the library is built.
 
 * ```ISprite```
-* ```ISpriteAsset```
+* ```ISpriteAssortment```
 * ```IGlyph```
 * ```IBitmapFont```
 * ```IPalette```
@@ -37,8 +37,8 @@ Sprites in FenixLib associate graphic with a description an ordered collection o
 define _virtual points_. The pivot point number 0 is called the _center of the sprite_ as it is used during drawing
 operations to center the sprite on the screen. The ```ISprite``` interface models this concept.
 
-### Sprite Assets
-Since games can require tons of sprites, it makes sense to arrange them in _collections of sprites_. This makes it both easier to work with them but also can provide performance benefits. Collections of sprites are represented in FenixLib by Sprite Assets. Sprite Assets are not mere containers, but impose some restrictions to the type of sprites it can contain. We will talk more about that later. A Sprite Asset assigns also a unique numeric identifier to each Sprite so as it can be later retrieved. Sprite assets concept is abstracted by the ```ISpriteAsset``` interface.
+### Sprite Assortments
+Since games can require tons of sprites, it makes sense to arrange them in _collections of sprites_. This makes it both easier to work with them but also can provide performance benefits. Collections of sprites are represented in FenixLib by the ```ISpriteAssortment``` type. Sprite assortments implementations are not mere containers, but impose some restrictions to the type of sprites it can contain. Sprite assortment assigns also a unique numeric identifier to each Sprite so as it can be later retrieved.
 
 ### Bitmap Fonts
 Computers rely on the use of fonts to display text in your computers. Each font contains information necessary to draw the shape of individual characters. Most of the fonts used today in text-processing applications are _vectorial_, meaning that each character can be scaled and rendered at any size without loosing quality because the _shape_ of each character is described in a _vectorial_ way.
