@@ -1,5 +1,5 @@
 # Examples
-The [Examples](https://github.com/dacucar/fenixlib/tree/master/FenixLib/Examples) folder contains a collection of example code that will help you start with FenixLib.
+The [Examples](https://github.com/dacucar/fenixlib/tree/master/FenixLib/Examples) folder contains a collection of example projects that will help you start with FenixLib. A convenient solution ```Examples.sln``` is found inside that loads all the example projects.
 
 ## ImageToMapConversion
 A console application showing how to load an image file (for example, a png file) and create a Map file from it.
