@@ -4,21 +4,10 @@ The [Examples](https://github.com/dacucar/fenixlib/tree/master/FenixLib/Examples
 ## ImageToMapConversion
 A console application showing how to load an image file (for example, a png file) and create a Map file from it.
 
-FenixLib assembly dependencies:
-* FenixLib.dll
-* FenixLib.Gdip.dll
-
 ## FenixLibAndGtk
 Shows how FenixLib could be used to create a Gtk# application, for example to create a Map, Fpg or Fnt editor.
-![](http://dacucar.com/fenixlib/FenixlibAndGtkExample.png)
-
-FenixLib assembly dependencies:
-* FenixLib.dll
-* FenixLib.Gtk.dll
+![screenshots](http://dacucar.com/fenixlib/FenixLibAndGtkExample.png)
 
 ## FenixLibAndWindowsForms
 Shows how FenixLib could be used to create a WindowsForms application, for example to create a Map, Fpg or Fnt editor.
-
-FenixLib assembly dependencies:
-* FenixLib.dll
-* FenixLib.Gdip.dll
+![screenshots](http://dacucar.com/fenixlib/FenixLibAndWindowsForms.png)
