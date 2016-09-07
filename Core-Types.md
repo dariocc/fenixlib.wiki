@@ -1,4 +1,4 @@
-The ```FenixLib.Core``` exposes the core types upon which the library is built.
+```FenixLib.Core``` exposes the core types upon which the library is built.
 
 * ```ISprite```
 * ```ISpriteAssortment```
