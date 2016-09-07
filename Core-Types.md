@@ -11,7 +11,7 @@ These types model the ground concepts that the library allows to work with. Sinc
 ## Concepts
 
 ### Graphic
-A graphic is FenixLib concept's for a 2D raster image, which are defined by their with, height and pixels. The ```IGraphic``` interface models this concept. Access to the pixel information is possible via the ```PixelData``` property, which is of type  ```byte[]```.
+A graphic is FenixLib concept's for a 2D raster image defined by their width, height and pixels. The ```IGraphic``` interface models this concept. Access to the pixel information is possible via the ```PixelData``` property, which is of type  ```byte[]```.
 
 There many possibilities on how to store pixel information or, in other words, ways that determine how the ```PixelData``` needs to be read during in order to "draw" the image. The different ways to store pixel information leads to what usually is called _pixel formats_. In FenixLib the pixel format concept is defined by the the static enummeration class ```GraphicFormat```.
 
@@ -29,13 +29,13 @@ The different graphic formats in FenixLib are motivated by the different graphic
   but an _index_ in a _color table_ called _palette_. A palette can contain up to RGB 256 colors.
 
 * 16bpp graphics.
-  
+  In this type of graphic every pixel is stored in two bytes. The first 5 bits are used for the red component, followed by 6 bits for the green component and the last 5 bits for the blue component. Transparency in these graphics is represented by color 0x0000, this is however a BennuGD / PixTudio specific convention.
 
 * 32bpp graphics.
-  TODO
+  Every pixel is stored in four bytes, with one byte for each alpha, red, green and blue components. Because a whole byte is reserved for the _alpha channel_, 32bpp graphics support several transparency levels.
 
 ### Sprites
-Sprites in FenixLib associate graphic with a description an ordered collection of coordinates called [Pivot Points](PivotPoints). This added information is relevant (useful) in the context of game programming because they allow to 
+Sprites in FenixLib associate a graphic with a description and an ordered collection of coordinates called [Pivot Points](PivotPoints). This added information is relevant (useful) in the context of game programming because they allow to 
 define _virtual points_. The pivot point number 0 is called the _center of the sprite_ as it is used during drawing
 operations to center the sprite on the screen. ```ISprite``` interface represent this concept inside FenixLib.
 
